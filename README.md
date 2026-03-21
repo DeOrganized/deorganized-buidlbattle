@@ -97,7 +97,7 @@ See [ARCHITECTURE.md](./ARCHITECTURE.md) for the system architecture overview.
 
 - 🌐 Platform: [deorganized.com](https://deorganized.com)
 - 🐦 Social Agent: [@DeOrganizedBTC](https://x.com/DeOrganizedBTC)
-- 🎥 Demo Video: *(link to be added)*
+- 🎥 Demo Video: https://www.youtube.com/watch?v=h-X8Coe5ZUc
 
 ---
 
