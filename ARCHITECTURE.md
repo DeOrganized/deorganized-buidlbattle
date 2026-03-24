@@ -11,7 +11,7 @@ DeOrganized runs as a set of coordinated services on Railway, connected through 
 ```
 ┌─────────────────────────────────────────────────────────────────────┐
 │                        deorganized.com                               │
-│                     (Next.js 16 Frontend)                            │
+│                  (React / Vite / TypeScript Frontend)                │
 │                                                                      │
 │   Creator Dashboard          Admin Dashboard                         │
 │   ├─ Studio                  ├─ Platform Stats                       │
@@ -72,8 +72,8 @@ User deposits STX ──→ Hiro API detects transfer ──→ DAP service mint
         │            │            │
         ▼            ▼            ▼
    Content Gen   DCPE Stream   Agent Ops
-   (100 or 50    (per upload)  (auto-deposit
-    credits)                    when low)
+   (50 credits   (per upload)  (auto-deposit
+    each)                       when low)
 ```
 
 **Credit lifecycle:**

@@ -24,7 +24,7 @@ Creators connect their Stacks wallet, deposit STX, and receive DAP credits. Thos
 Off-chain credit ledger backed by on-chain STX deposits. Creators deposit STX to a platform address with a unique memo code; the Hiro API deposit watcher detects the transaction within 30 seconds and mints credits at 100 DAP per STX. Credits power all platform services — content generation, streaming, and agent operations. Full transaction history, balance checks, and credit deduction middleware.
 
 ### Content Engine (Creator-Facing)
-DAP-gated content generation marketplace. Creators choose between News Package (100 credits) or Stacks Package (50 credits), hit Generate, and receive a complete content package: a full article, a 7-tweet X thread, and an AI-generated landscape thumbnail. The pipeline uses Claude Haiku for editorial ranking and narrative thesis generation, DALL-E 3 for thumbnails, and operator-configurable editorial guidance.
+DAP-gated content generation marketplace. Creators choose between News Package (50 credits) or Stacks Package (50 credits), hit Generate, and receive a complete content package: a full article, a 7-tweet X thread, and an AI-generated landscape thumbnail. The pipeline uses Claude Haiku for editorial ranking and narrative thesis generation, DALL-E 3 for thumbnails, and operator-configurable editorial guidance.
 
 ### Autonomous Social Agent (Gabby)
 A fully autonomous agent running on Railway with her own Stacks wallet, DAP credits, and X account (@DeOrganizedBTC). Runs on dual cron schedules (news + Stacks ecosystem content). When credits are low, she auto-deposits STX from her wallet. After content generation, she posts 7-tweet threads with thumbnails to X and tips platform creators in sBTC and USDCx using x402 payment challenges — real on-chain SIP-010 contract calls with post-condition enforcement, verified on the Hiro explorer. Runtime configuration toggles allow operators to enable/disable individual cycle steps (content generation, X posting, tipping) without redeployment.
@@ -56,7 +56,7 @@ Configurable reward triggers that mint DAP credits for platform actions: welcome
 
 | Layer | Technology |
 |-------|-----------|
-| Frontend | Next.js 16, TypeScript, Tailwind CSS |
+| Frontend | React (Vite), TypeScript, Tailwind CSS |
 | Backend API | Django REST Framework |
 | Agent Services | Node.js, Express |
 | Streaming Engine | Flask, ffmpeg, rclone |
